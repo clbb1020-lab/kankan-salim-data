@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-21T17:53:00+09:00",
+  "updatedAt": "2026-12-22T06:28:40+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
@@ -8,7 +8,7 @@
   "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~11번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 10,
+  "featuredId": 11,
   "items": [
     {
       "id": 1,
