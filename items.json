@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-24T08:11:30+09:00",
+  "updatedAt": "2026-12-25T08:37:21+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~13번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~14번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 13,
+  "featuredId": 14,
   "items": [
     {
       "id": 1,
@@ -259,7 +259,7 @@
       "url": "https://link.coupang.com/a/jEVdJB2124",
       "image": "item10.jpg",
       "status": "active",
-      "badge": "골드박스",
+      "badge": "",
       "expiresAt": "2026-12-21T23:59:59+09:00"
     },
     {
@@ -311,7 +311,7 @@
       "url": "https://link.coupang.com/a/jFSwkqiFky",
       "image": "images/item12.jpg",
       "status": "active",
-      "badge": "골드박스",
+      "badge": "",
       "expiresAt": "2026-12-22T23:59:59+09:00"
     },
     {
@@ -337,6 +337,32 @@
       "reel": null,
       "url": "https://link.coupang.com/a/jJfKd3E7ki",
       "image": "images/item13.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 14,
+      "category": "주방·용기",
+      "title": "락앤락 비스프리 모듈러 직사각 밀폐용기 4개입 (910ml)",
+      "summary": "17,930원 (65%↓ · 1개당 4,483원) · 한 달 1,000명+ 구매 · 리뷰 15,350",
+      "points": [
+        "전자레인지 사용 가능 · 6mm 히든캡",
+        "BPA FREE · 호평받은 트라이탄 소재",
+        "직사각 910ml 4개입 · 모듈러로 차곡차곡"
+      ],
+      "price": "17,930원 (65%↓ · 1개당 4,483원)",
+      "proof": "한 달 1,000명+ 구매 · 리뷰 15,350 · ★5.0 · 브랜드샵",
+      "tags": [
+        "락앤락",
+        "밀폐용기",
+        "반찬통",
+        "주방용기",
+        "트라이탄"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jKWkfVOKhU",
+      "image": "images/item14.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
