@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-25T08:37:21+09:00",
+  "updatedAt": "2026-12-26T08:31:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~14번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~15번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 14,
+  "featuredId": 15,
   "items": [
     {
       "id": 1,
@@ -363,6 +363,33 @@
       "reel": null,
       "url": "https://link.coupang.com/a/jKWkfVOKhU",
       "image": "images/item14.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 15,
+      "category": "수납·정리",
+      "title": "키루에 폴딩 수납장 리빙박스 수납 정리함 접이식 보관함 다용도 수납함 (4단·투명 도어·바퀴형)",
+      "summary": "70,000원 → 31,500원 (55%↓) · 한 달 1,000명+ 구매 · 리뷰 1,917",
+      "points": [
+        "4단 폴딩 접이식 · 투명 도어로 속이 한눈에",
+        "하단 바퀴형이라 밀고 당기기 편함",
+        "간식·음료·책·장난감까지 다용도 수납"
+      ],
+      "price": "31,500원 (55%↓ · 70,000원 → 31,500원)",
+      "proof": "한 달 1,000명+ 구매 · 리뷰 1,917 · ★4.5 · 무료배송",
+      "tags": [
+        "키루에",
+        "리빙박스",
+        "폴딩 수납장",
+        "접이식 수납함",
+        "정리함",
+        "수납장"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jMAHgnez3A",
+      "image": "images/item15.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
