@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T08:31:00+09:00",
+  "updatedAt": "2026-12-27T08:33:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~15번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~16번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 15,
+  "featuredId": 16,
   "items": [
     {
       "id": 1,
@@ -390,6 +390,33 @@
       "reel": null,
       "url": "https://link.coupang.com/a/jMAHgnez3A",
       "image": "images/item15.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 16,
+      "category": "주방·용기",
+      "title": "EZn이지엔 프리미엄 더블지퍼백, 대(L), 60개입, 1개 (냉장·냉동 겸용)",
+      "summary": "21,360원 → 11,290원 (47%↓ · 1매당 188원) · 한 달 1,000명+ 구매 · 리뷰 10,031",
+      "points": [
+        "냉장·냉동 겸용 · 냄새 이중 차단 더블지퍼",
+        "PE 소재 · 호평받은 국물 방지 밀폐 구조",
+        "대(L) 60개입 · 1매당 188원 · 무료배송"
+      ],
+      "price": "11,290원 (47%↓ · 21,360원 → 11,290원 · 1매당 188원)",
+      "proof": "한 달 1,000명+ 구매 · 리뷰 10,031 · ★5.0 · 무료배송",
+      "tags": [
+        "이지엔",
+        "더블지퍼백",
+        "지퍼백",
+        "냉동보관",
+        "주방용기",
+        "살림꿀템"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jOfTToxNq8",
+      "image": "images/item16.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
