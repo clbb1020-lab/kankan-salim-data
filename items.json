@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-27T08:33:00+09:00",
+  "updatedAt": "2026-12-28T11:35:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~16번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~17번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 16,
+  "featuredId": 17,
   "items": [
     {
       "id": 1,
@@ -417,6 +417,33 @@
       "reel": null,
       "url": "https://link.coupang.com/a/jOfTToxNq8",
       "image": "images/item16.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 17,
+      "category": "욕실·주방",
+      "title": "마더스홈 메모리폼 발매트, 자수, 40×60cm (그레이·블루 등 옵션)",
+      "summary": "정가 30,200원 → 7,930원~ (와우 73%↓) · 리뷰 3만+ · ★4.8",
+      "points": [
+        "1.5cm 통 메모리폼 · 폭신한 쿠션감",
+        "극세사 빠른 흡수 + 논슬립 패드",
+        "세탁기·건조기 사용 가능 (세탁망 권장)"
+      ],
+      "price": "7,930원~ (와우회원가 · 일반 8,400원 · 정가 30,200원 · 옵션별 상이)",
+      "proof": "리뷰 3만+ · ★4.8 · 로켓배송 · 무료배송",
+      "tags": [
+        "마더스홈",
+        "메모리폼 발매트",
+        "욕실 매트",
+        "주방 매트",
+        "논슬립",
+        "살림꿀템"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jP67dhd03M",
+      "image": "images/item17.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
