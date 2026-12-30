@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-28T12:53:00+09:00",
+  "updatedAt": "2026-12-30T09:15:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~17번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~18번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 17,
+  "featuredId": 18,
   "items": [
     {
       "id": 1,
@@ -444,6 +444,33 @@
       "reel": "https://www.instagram.com/clbb1020/reel/Dhej7u7sOx3/",
       "url": "https://link.coupang.com/a/jP67dhd03M",
       "image": "images/item17.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 18,
+      "category": "싱크대",
+      "title": "OMBRY 1+1 주방 확장형 후라이팬 정리대 (화이트 2개)",
+      "summary": "18,320원 (2개입 · 개당 9,160원) · 리뷰 1,923 · 로켓배송",
+      "points": [
+        "길이 30.5~56cm 확장형 · 하부장에 딱 맞게",
+        "칸막이 7개로 후라이팬·냄비·뚜껑 간격 조절",
+        "1+1 화이트 2개입 · 세워서 꺼내기 편한 수납"
+      ],
+      "price": "18,320원 (2개입 · 개당 9,160원)",
+      "proof": "리뷰 1,923 · 로켓배송 · 최근 3주 평균 대비 4% 저렴",
+      "tags": [
+        "OMBRY",
+        "후라이팬 정리대",
+        "주방 정리대",
+        "싱크대 하부장 정리",
+        "확장형 정리대",
+        "살림꿀템"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jThsE71wZg",
+      "image": "images/item18.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
