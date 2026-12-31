@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-30T10:12:00+09:00",
+  "updatedAt": "2026-12-31T16:15:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~18번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~19번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 18,
+  "featuredId": 19,
   "items": [
     {
       "id": 1,
@@ -471,6 +471,33 @@
       "reel": "https://www.instagram.com/clbb1020/reel/DhjYRCfBbJQ/",
       "url": "https://link.coupang.com/a/jThsE71wZg",
       "image": "images/item18.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 19,
+      "category": "싱크대",
+      "title": "KDNC 길이 조절 가능한 2층 싱크대 수납 선반 (이중 8구 파티션 · 블랙)",
+      "summary": "19,700원 (21%↓ · 정가 25,090원) · 리뷰 333 · 한 달 100명+ 구매 · 무료배송",
+      "points": [
+        "길이 조절 가능 · 하수관 피해서 설치",
+        "탄소강 재질 · 부식/녹 방지 · 대용량 2층 수납",
+        "이중 8구 파티션 · 브랜드(케이디엔씨) 직접 판매"
+      ],
+      "price": "19,700원 (21%↓ · 정가 25,090원 · 1개당 19,700원)",
+      "proof": "리뷰 333 · 한 달간 100명 이상 구매 · 무료배송 · 30일 무료반품",
+      "tags": [
+        "KDNC",
+        "싱크대 수납 선반",
+        "2층 싱크대 선반",
+        "길이 조절 선반",
+        "싱크대 하부장 정리",
+        "살림꿀템"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jVqawsxxC0",
+      "image": "images/item19.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
