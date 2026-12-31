@@ -1,14 +1,14 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-31T20:05:00+09:00",
+  "updatedAt": "2027-01-01T09:00:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
   "title": "칸칸살림 · 살림·주방·수납 꿀템",
-  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~20번 상품이 바로 나와요.",
+  "bio": "릴스에서 본 번호를 검색창에 입력하세요. 1~21번 상품이 바로 나와요.",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "logo": "logo.png",
-  "featuredId": 20,
+  "featuredId": 21,
   "items": [
     {
       "id": 1,
@@ -525,6 +525,33 @@
       "reel": null,
       "url": "https://link.coupang.com/a/jVG9zO4028",
       "image": "images/item20.jpg",
+      "status": "active",
+      "badge": "오늘의 픽",
+      "expiresAt": null
+    },
+    {
+      "id": 21,
+      "category": "싱크대",
+      "title": "코멧 다용도 스테인리스 자동배수 식기건조대 (블랙 · 2단 · 1개)",
+      "summary": "20,440원 (79%↓ · 정가 99,800원) · 리뷰 1,181 · 한 달 500명+ 구매 · 무료배송",
+      "points": [
+        "U자 홈 도마랙 · 360도 회전 배수관",
+        "자동배수 · 스테인리스 · 블랙 2단",
+        "한 달간 500명 이상 구매 · 리뷰 1,181 · 식기건조대 구매 23위"
+      ],
+      "price": "20,440원 (79%↓ · 정가 99,800원 · 1개당 20,440원)",
+      "proof": "리뷰 1,181 · 한 달간 500명 이상 구매 · 식기건조대 구매 23위 · 무료배송",
+      "tags": [
+        "코멧 식기건조대",
+        "스테인리스 식기건조대",
+        "자동배수 식기건조대",
+        "주방 식기건조대",
+        "싱크대 정리",
+        "살림꿀템"
+      ],
+      "reel": null,
+      "url": "https://link.coupang.com/a/jWAsf8NhAW",
+      "image": "images/item21.jpg",
       "status": "active",
       "badge": "오늘의 픽",
       "expiresAt": null
