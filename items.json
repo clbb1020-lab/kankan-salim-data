@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T09:00:00+09:00",
+  "updatedAt": "2027-01-01T09:10:00+09:00",
   "account": "@clbb1020",
   "brandName": "칸칸살림",
   "brandInitial": "칸",
@@ -522,7 +522,7 @@
         "욕실 수납",
         "살림꿀템"
       ],
-      "reel": null,
+      "reel": "https://www.instagram.com/clbb1020/reel/DhodDZnBB1_/",
       "url": "https://link.coupang.com/a/jVG9zO4028",
       "image": "images/item20.jpg",
       "status": "active",
